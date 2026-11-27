@@ -890,4 +890,4 @@ while god_done == False:   # loop for this god
 print("Dionysus unlocked!")
 
 print()
-print("You conquered all 12 gods of Olympus!")
+print("You completed all 12 gods of Olympus!")
